@@ -1,0 +1,34 @@
+# 非遗手工艺线上博物馆 - 项目依赖
+# 运行方式: pip install -r requirements.txt
+
+# Django框架
+Django>=6.0.4
+
+# 图像处理
+Pillow>=10.0.0
+
+# 富文本编辑器 (可选)
+# django-ckeditor>=6.7.0
+
+# 搜索功能增强 (可选)
+# django-haystack>=3.2.1
+# whoosh>=2.7.4
+
+# 数据库迁移工具
+# django-migrate-sql-deux>=0.4.1
+
+# 性能优化 (可选)
+# django-cacheops>=6.1
+
+# 调试工具 (开发环境)
+# django-debug-toolbar>=4.0.0
+
+# 表单美化 (可选)
+# django-widget-tweaks>=1.5.0
+
+# 日期处理
+# python-dateutil>=2.8.2
+
+# 数据验证
+# django-crispy-forms>=2.1
+# crispy-bootstrap5>=2.0.0
